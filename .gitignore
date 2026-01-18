@@ -1,5 +1,17 @@
-.venv/
-data/
+# Python
 __pycache__/
-*.h5
-*.keras
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Models
+model/
+
+# Dataset
+data/
+
+# Predicted masks
+predicted_masks/
